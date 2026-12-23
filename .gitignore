@@ -1,0 +1,26 @@
+# 비공개 참고 자료와 데이터 (행 단위 자료는 공개하지 않음)
+reference-private/
+data/*
+!data/README.md
+results/*
+!results/README.md
+*.csv
+*.xlsx
+*.xpt
+*.sav
+*.zip
+*.pdf
+
+# 모델 파일
+models/
+*.keras
+*.h5
+*.joblib
+*.pkl
+
+# 로컬 환경
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.claude/
