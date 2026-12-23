@@ -10,6 +10,7 @@ results/*
 *.sav
 *.zip
 *.pdf
+!docs/paper-2023.pdf
 
 # 모델 파일
 models/
